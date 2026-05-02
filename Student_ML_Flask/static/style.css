@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+{% if prediction_text %}
+
+<h3>📊 Data Visualizations</h3>
+
+<div style="display:flex; justify-content:center; flex-wrap:wrap;">
+    <img src="{{ url_for('static', filename='graph1.png') }}" width="350">
+    <img src="{{ url_for('static', filename='graph2.png') }}" width="350">
+</div>
+
+{% endif %}
+img {
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+img {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
